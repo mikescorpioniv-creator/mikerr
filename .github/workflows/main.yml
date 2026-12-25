@@ -351,7 +351,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: .\scripts\Setup-Remote.ps1
       - name: Restore saved progress
-        run: .\scripts\Restore-Progress.ps1\scripts\Restore-Progress.ps1
+        run: .\scripts\Restore-Progress.ps1
       - name: Session - connect now
         env:
           MINUTES: ${{ inputs.session_minutes }}
